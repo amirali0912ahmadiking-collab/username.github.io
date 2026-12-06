@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FBI | کلن آر پی سیتی</title>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* تنظیمات پایه */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Vazirmatn', Tahoma, sans-serif;
+        }
+
+        body {
+            background-color: #0f1115;
+            color: #a0a5b1;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* بخش بالای سایت (هدر) */
+        header {
+            background-color: #161920;
+            border-bottom: 1px solid #2a2e37;
+            padding: 20px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            color: #3b82f6; /* رنگ آبی رسمی */
+        }
+
+        nav a {
+            color: #a0a5b1;
+            text-decoration: none;
+            margin-right: 25px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+        }
+
+        /* بخش اصلی (Hero) */
+        .hero {
+            padding: 120px 20px;
+            text-align: center;
+            background-color: #0f1115;
+            border-bottom: 1px solid #2a2e37;
+        }
+
+        .hero h1 {
+            color: #ffffff;
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: -0.5px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 40px auto;
+            color: #8b92a5;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #ffffff;
+            color: #0f1115;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 4px;
+            transition: background-color 0.2s ease;
+            border: 1px solid #ffffff;
+        }
+
+        .btn:hover {
+            background-color: #e2e8f0;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: #ffffff;
+            margin-left: 15px;
+        }
+
+        .btn-outline:hover {
+            background-color: #2a2e37;
+            border-color: #2a2e37;
+        }
+
+        /* بخش محتوا */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 80px 5%;
+        }
+
+        .section-title {
+            color: #ffffff;
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #2a2e37;
+            display: inline-block;
+        }
+
+        /* درباره ما */
+        .about-text {
+            max-width: 800px;
+            margin-bottom: 60px;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* قوانین */
+        .rules-list {
+            list-style: none;
+            margin-bottom: 60px;
+        }
+
+        .rules-list li {
+            background-color: #161920;
+            border: 1px solid #2a2e37;
+            padding: 15px 20px;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .rules-list li::before {
+            content: "•";
+            color: #3b82f6;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-left: 15px;
+        }
+
+        /* جدول رتبه‌ها */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 60px;
+            background-color: #161920;
+            border: 1px solid #2a2e37;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: right;
+            border-bottom: 1px solid #2a2e37;
+        }
+
+        th {
+            background-color: #1c2029;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* فوتر */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 1px solid #2a2e37;
+            font-size: 0.9rem;
+            color: #6b7280;
+            background-color: #0f1115;
+        }
+
+        /* واکنش‌گرایی موبایل */
+        @media (max-width: 768px) {
+            nav {
+                display: none; /* در موبایل منو مخفی می‌شود برای سادگی */
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .btn {
+                display: block;
+                margin-bottom: 10px;
+            }
+            .btn-outline {
+                margin-left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                FBI <span>RP CITY</span>
+            </div>
+            <nav>
+                <a href="#about">درباره ما</a>
+                <a href="#rules">قوانین</a>
+                <a href="#ranks">رتبه‌ها</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>اداره تحقیقات فدرال</h1>
+        <p>حفظ نظم، اجرای قانون و برقراری عدالت در سرور آر پی سیتی. ما در کنار شما هستیم تا محیطی امن و حرفه‌ای داشته باشیم.</p>
+        <div>
+            <a href="#join" class="btn">درخواست عضویت</a>
+            <a href="#about" class="btn btn-outline">اطلاعات بیشتر</a>
+        </div>
+    </section>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2 class="section-title">درباره کلن</h2>
+            <div class="about-text">
+                <p>کلن FBI (اداره تحقیقات فدرال) یکی از ارکان اصلی برقراری امنیت در سرور آر پی سیتی است. هدف ما ایجاد یک محیط سالم، دور از هرج و مرج و پر از هیجان برای تمامی بازیکنان است.</p>
+                <p>ما به دنبال افرادی هستیم که دارای روحیه کار تیمی، احترام به قوانین و قدرت تصمیم‌گیری در شرایط سخت باشند. پیوستن به ما فقط یک انتخاب نیست، بلکه یک تعهد به حرفه‌ای‌گری است.</p>
+            </div>
+        </section>
+
+        <section id="rules">
+            <h2 class="section-title">قوانین و مقررات</h2>
+            <ul class="rules-list">
+                <li>احترام کامل به تمامی اعضا و فرماندهان در اولویت قرار دارد. توهین و تمسخر به شدت پیگرد قانونی دارد.</li>
+                <li>حضور فعال و منظم در سرور و شرکت در ماموریت‌های کلن الزامی است.</li>
+                <li>افشای اطلاعات داخلی کلن به افراد بیرونی خیانت محسوب شده و موجب اخراج فوری می‌شود.</li>
+                <li>استفاده از هرگونه تقلب، هک یا باگ در بازی باعث اخراج دائمی و گزارش به مدیریت سرور خواهد شد.</li>
+                <li>دستورات افسران ارشد باید بدون چون و چرا اجرا شود، مگر در مواردی که خلاف قوانین اصلی سرور باشد.</li>
+            </ul>
+        </section>
+
+        <section id="ranks">
+            <h2 class="section-title">سلسله مراتب کلن</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>عنوان رتبه</th>
+                        <th>سطح دسترسی</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>رئیس اداره (Director)</td>
+                        <td>مدیریت کل کلن و تصمیم‌گیری نهایی</td>
+                    </tr>
+                    <tr>
+                        <td>معاون رئیس (Deputy)</td>
+                        <td>نظارت بر افسران و مدیریت عملیات‌ها</td>
+                    </tr>
+                    <tr>
+                        <td>افسر ارشد (Senior Officer)</td>
+                        <td>آموزش نیروهای جدید و فرماندهی تیم‌ها</td>
+                    </tr>
+                    <tr>
+                        <td>مامور ویژه (Special Agent)</td>
+                        <td>انجام ماموریت‌های حساس و تحقیقات میدانی</td>
+                    </tr>
+                    <tr>
+                        <td>مامور (Agent)</td>
+                        <td>گشت‌زنی، حفظ امنیت و اجرای قانون</td>
+                    </tr>
+                    <tr>
+                        <td>کارآموز (Trainee)</td>
+                        <td>دوره‌های آموزشی و فعالیت تحت نظر افسران</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>تمامی حقوق محفوظ است © ۲۰۲۴ | کلن FBI سرور آر پی سیتی</p>
+    </footer>
+
+</body>
+  </html>
